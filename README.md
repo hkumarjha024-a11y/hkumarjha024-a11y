@@ -1,4 +1,4 @@
-## Hi there 👋# Hi, I'm Harsh Kumar Jha 👋
+# Hi, I'm Harsh Kumar Jha 👋
 ### 13-Year-Old Aspiring AI Architect & Future Founder of *Nageshwar AI Tech* (Grand Launch: 2034)
 
 🎂 *Age:* Currently *13 years old* (Starting early in 2026 to build a 7-year deep-tech foundation).  
